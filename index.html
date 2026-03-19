@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#10b981">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="AI Assistant">
+  <title>AI Assistant - Asistenti Yt Personal</title>
+
+  <!-- Manifest -->
+
+  <link rel="manifest" href="data:application/json;base64,eyJuYW1lIjoiQUkgQXNzaXN0YW50IC0gQXNpc3RlbnRpIFl0IFBlcnNvbmFsIiwic2hvcnRfbmFtZSI6IkFJIEFzc2lzdGFudCIsInN0YXJ0X3VybCI6Ii4vIiwiZGlzcGxheSI6InN0YW5kYWxvbmUiLCJiYWNrZ3JvdW5kX2NvbG9yIjoiIzBhMGUxYSIsInRoZW1lX2NvbG9yIjoiIzEwYjk4MSIsIm9yaWVudGF0aW9uIjoicG9ydHJhaXQiLCJpY29ucyI6W3sic3JjIjoiZGF0YTppbWFnZS9zdmcreG1sO2Jhc2U2NCxQSE4yWnlCM2FXUjBhRDBpTVRJNElpQm9aV2xuYUhROUlqRXlPQ0lnZG1sbGQwSnZlRDBpTUNBd0lERXlPQ0F4TWpnaUlHWnBiR3c5SW01dmJtVWlJSGh0Ykc1elBTSm9kSFJ3T2k4dmQzZDNMbmN6TG05eVp5OHlNREF3TDNOMlp5SStQSEpsWTNRZ2QybGtkR2c5SWpFeU9DSWdhR1ZwWjJoMFBTSXhNamdpSUhKNFBTSXlOQ0lnWm1sc2JEMGlJekV3WWprNE1TSXZQanh3WVhSb0lHUTlJazB6TmlBMk5FRXlPQ0F5T0NBd0lEQWdNU0EyTkNBNU1rRXlPQ0F5T0NBd0lEQWdNU0E1TWlBMk5FRXlPQ0F5T0NBd0lEQWdNU0EyTkNBek5pSWdabWxzYkQwaUkzZG9hWFJsSWk4K1BIQmhkR2dnWkQwaVRUWTBJRFl3UVRJMElESTBJREFnTUNBeElEWTBJRGcwUVRJMElESTBJREFnTUNBeElEZzBJRFkwUVRJMElESTBJREFnTUNBeElEWTBJRFkwV2lJZ1ptbHNiRDBpSTJVNFpXRmxaQ0l2UGp3dmMzWm5QZz09Iiwic2l6ZXMiOiIxMjh4MTI4IiwidHlwZSI6ImltYWdlL3N2Zyt4bWwiLCJwdXJwb3NlIjoiYW55IG1hc2thYmxlIn0seyJzcmMiOiJkYXRhOmltYWdlL3N2Zyt4bWw7YmFzZTY0LFBITjJaeUIzYVdSMGFEMGlOVEV5SWlCb1pXbG5hSFE5SWpVeE1pSWdkbWxsZDBKdmVEMGlNQ0F3SURVU01USWdOVEV5SWlCbWFXeHNQU0p1YjI1bElpQjRiV3h1Y3owaWFIUjBjRG92TDNkM2R5NTNNeTV2Y21jdk1qQXdNQzl6ZG1jaVBqeHlaV04wSUhkcFpIUm9QU0kxTVRJaUlHaGxhV2RvZEQwaU5URXlJaUJ5ZUQwaU9UWWlJR1pwYkd3OUlpTXhNR0k1T0RFaUx6NDhjR0YwYUNCa1BTSk5NVE0wSURFeE9VRTROQ0E0TkNBd0lEQWdNU0F4TXpRZ01qQXpRVGcwSURnMElEQWdNQ0F4SURJd015QXhNelJCT0RRZ09EUWdNQ0F3SURFZ01UTTBJREV4T1ZvaUlHWnBiR3c5SWlOM1pXNXdjUzQ5SWk4K1BIQmhkR2dnWkQwaVRURTVPQ0F4TmpWQk9UWWdPVFlnTUNBd0lERWdNVGs0SURJMk5VRTVOaUE1TmlBd0lEQWdNU0F5TmpVZ01UazRRVGsySURrMklEQWdNQ0F4SURFNU9DQXhOalZhSWlCbWFXeHNQU0lqWlRobFlXVmtJaTgrUEM5emRtYytJZz09Iiwic2l6ZXMiOiI1MTJ4NTEyIiwidHlwZSI6ImltYWdlL3N2Zyt4bWwiLCJwdXJwb3NlIjoiYW55IG1hc2thYmxlIn1dLCJkZXNjcmlwdGlvbiI6IkFzaXN0ZW50aSB5dCBwZXJzb25hbCBBSSBwZXIgb3JnYW5pamltLCBrdWp0ZXNhIGRoZSBtYnNodGV0amUifQ==">
+
+  <!-- Icons -->
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgdmlld0JveD0iMCAwIDEyOCAxMjgiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyNCIgZmlsbD0iIzEwYjk4MSIvPjxwYXRoIGQ9Ik0zNiA2NEEyOCAyOCAwIDAgMSA2NCA5MkEyOCAgMjggMCAwIDEgOTIgNjRBMjggMjggMCAwIDEgNjQgMzYiIGZpbGw9IiN3aGl0ZSIvPjxwYXRoIGQ9Ik02NCA2MEEyNCAyNCAwIDAgMSA2NCA4NEEyNCAyNCAwIDAgMSA4NCA2NEEyNCAyNCAwIDAgMSA2NCA2NFoiIGZpbGw9IiNlOGVhZWQiLz48L3N2Zz4=">
+  <link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgdmlld0JveD0iMCAwIDEyOCAxMjgiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyNCIgZmlsbD0iIzEwYjk4MSIvPjxwYXRoIGQ9Ik0zNiA2NEEyOCAyOCAwIDAgMSA2NCA5MkEyOCAyOCAwIDAgMSA5MiA2NEEyOCAyOCAwIDAgMSA2NCAzNiIgZmlsbD0iI3doaXRlIi8+PHBhdGggZD0iTTY0IDYwQTI0IDI0IDAgMCAxIDY0IDg0QTI0IDI0IDAgMCAxIDg0IDY0QTI0IDI0IDAgMCAxIDY0IDY0WiIgZmlsbD0iI2U4ZWFlZCIvPjwvc3ZnPg==">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      background: #0a0e1a;
+      color: #f3f4f6;
+      overflow: hidden;
+      height: 100vh;
+      width: 100vw;
+      position: fixed;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    #app {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    /* Header */
+    .header {
+      background: #1f2937;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+      min-height: 64px;
+    }
+
+    .avatar {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      box-shadow: 0 2px 8px rgba(16, 185, 129, 0.3);
+      flex-shrink: 0;
+    }
+
+    .header-info {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .header-name {
+      font-weight: 600;
+      font-size: 17px;
+      color: #f3f4f6;
+    }
+
+    .header-status {
+      font-size: 13px;
+      color: #9ca3af;
+      margin-top: 2px;
+    }
+
+    /* Chat Area */
+    .chat-container {
+      flex: 1;
+      overflow-y: auto;
+      overflow-x: hidden;
+      padding: 16px;
+      background-image: 
+        linear-gradient(rgba(255, 255, 255, 0.01) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.01) 1px, transparent 1px);
+      background-size: 20px 20px;
+      background-color: #0a0e1a;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .messages {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .welcome {
+      display: flex;
+      justify-content: center;
+      margin: 32px 0;
+    }
+
+    .welcome-card {
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid rgba(16, 185, 129, 0.2);
+      border-radius: 12px;
+      padding: 16px 24px;
+      color: #10b981;
+      font-size: 14px;
+      text-align: center;
+      max-width: 80%;
+    }
+
+    .date-header {
+      display: flex;
+      justify-content: center;
+      margin: 16px 0 8px 0;
+    }
+
+    .date-badge {
+      background: rgba(31, 41, 55, 0.8);
+      border-radius: 8px;
+      padding: 6px 14px;
+      font-size: 12px;
+      color: #9ca3af;
+      font-weight: 500;
+    }
+
+    .message {
+      display: flex;
+      margin-bottom: 4px;
+    }
+
+    .message.user {
+      justify-content: flex-end;
+    }
+
+    .message.assistant {
+      justify-content: flex-start;
+    }
+
+    .bubble {
+      max-width: 75%;
+      padding: 10px 14px;
+      font-size: 15px;
+      line-height: 1.5;
+      word-break: break-word;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+      position: relative;
+    }
+
+    .bubble.user {
+      background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+      color: #ffffff;
+      border-radius: 12px 12px 2px 12px;
+    }
+
+    .bubble.assistant {
+      background: #1f2937;
+      color: #f3f4f6;
+      border-radius: 12px 12px 12px 2px;
+    }
+
+    .message-time {
+      font-size: 11px;
+      margin-top: 4px;
+      text-align: right;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 4px;
+    }
+
+    .bubble.user .message-time {
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .bubble.assistant .message-time {
+      color: #9ca3af;
+    }
+
+    .typing {
+      display: flex;
+      justify-content: flex-start;
+      margin-bottom: 8px;
+    }
+
+    .typing-bubble {
+      background: #1f2937;
+      border-radius: 12px 12px 12px 2px;
+      padding: 12px 16px;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+    }
+
+    .typing-dots {
+      display: flex;
+      gap: 6px;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #9ca3af;
+      animation: bounce 1.4s infinite ease-in-out;
+    }
+
+    .dot:nth-child(1) { animation-delay: 0s; }
+    .dot:nth-child(2) { animation-delay: 0.16s; }
+    .dot:nth-child(3) { animation-delay: 0.32s; }
+
+    @keyframes bounce {
+      0%, 60%, 100% { transform: translateY(0); }
+      30% { transform: translateY(-10px); }
+    }
+
+    /* Input Area */
+    .input-container {
+      background: #1f2937;
+      padding: 12px 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      gap: 12px;
+      align-items: flex-end;
+      min-height: 64px;
+    }
+
+    .input-wrapper {
+      flex: 1;
+      background: #374151;
+      border-radius: 20px;
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+    }
+
+    #messageInput {
+      flex: 1;
+      background: transparent;
+      border: none;
+      color: #f3f4f6;
+      font-size: 15px;
+      outline: none;
+      resize: none;
+      max-height: 120px;
+      min-height: 24px;
+      line-height: 1.5;
+      font-family: inherit;
+    }
+
+    #messageInput::placeholder {
+      color: #9ca3af;
+    }
+
+    .send-button {
+      background: #10b981;
+      border: none;
+      border-radius: 50%;
+      width: 48px;
+      height: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: white;
+      box-shadow: 0 2px 8px rgba(16, 185, 129, 0.3);
+      transition: all 0.2s;
+      flex-shrink: 0;
+    }
+
+    .send-button:disabled {
+      background: rgba(16, 185, 129, 0.5);
+      cursor: not-allowed;
+    }
+
+    .send-button:active:not(:disabled) {
+      transform: scale(0.95);
+    }
+
+    /* Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: rgba(156, 163, 175, 0.3);
+      border-radius: 3px;
+    }
+
+    /* Install Banner */
+    .install-banner {
+      position: fixed;
+      bottom: 80px;
+      left: 16px;
+      right: 16px;
+      background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+      padding: 16px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+      display: none;
+      align-items: center;
+      gap: 12px;
+      z-index: 1000;
+      animation: slideUp 0.3s ease-out;
+    }
+
+    @keyframes slideUp {
+      from {
+        transform: translateY(100px);
+        opacity: 0;
+      }
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    .install-banner.show {
+      display: flex;
+    }
+
+    .install-content {
+      flex: 1;
+    }
+
+    .install-title {
+      font-weight: 600;
+      font-size: 15px;
+      margin-bottom: 4px;
+    }
+
+    .install-text {
+      font-size: 13px;
+      opacity: 0.9;
+    }
+
+    .install-button {
+      background: white;
+      color: #10b981;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 14px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .close-banner {
+      background: rgba(255, 255, 255, 0.2);
+      border: none;
+      color: white;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+  </style>
+
+</head>
+<body>
+  <div id="app">
+    <!-- Header -->
+    <div class="header">
+      <div class="avatar">🤖</div>
+      <div class="header-info">
+        <div class="header-name">AI Assistant</div>
+        <div class="header-status" id="status">online</div>
+      </div>
+    </div>
+
+```
+<!-- Chat -->
+<div class="chat-container" id="chatContainer">
+  <div class="messages" id="messages"></div>
+</div>
+
+<!-- Input -->
+<div class="input-container">
+  <div class="input-wrapper">
+    <textarea 
+      id="messageInput" 
+      placeholder="Shkruaj një mesazh" 
+      rows="1"
+    ></textarea>
+  </div>
+  <button class="send-button" id="sendButton">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <line x1="22" y1="2" x2="11" y2="13"></line>
+      <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+    </svg>
+  </button>
+</div>
+
+<!-- Install Banner -->
+<div class="install-banner" id="installBanner">
+  <div class="install-content">
+    <div class="install-title">Instalo në telefon 📱</div>
+    <div class="install-text">Shto në ekranin kryesor për akses të shpejtë</div>
+  </div>
+  <button class="install-button" id="installButton">Instalo</button>
+  <button class="close-banner" id="closeBanner">✕</button>
+</div>
+```
+
+  </div>
+
+  <script>
+    // PWA Installation
+    let deferredPrompt;
+    const installBanner = document.getElementById('installBanner');
+    const installButton = document.getElementById('installButton');
+    const closeBanner = document.getElementById('closeBanner');
+
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      deferredPrompt = e;
+      
+      // Show install banner if not already installed
+      if (!window.matchMedia('(display-mode: standalone)').matches) {
+        setTimeout(() => {
+          installBanner.classList.add('show');
+        }, 3000);
+      }
+    });
+
+    installButton.addEventListener('click', async () => {
+      if (deferredPrompt) {
+        deferredPrompt.prompt();
+        const { outcome } = await deferredPrompt.userChoice;
+        deferredPrompt = null;
+        installBanner.classList.remove('show');
+      }
+    });
+
+    closeBanner.addEventListener('click', () => {
+      installBanner.classList.remove('show');
+    });
+
+    // Service Worker Registration
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        const swCode = `
+          self.addEventListener('install', (event) => {
+            self.skipWaiting();
+          });
+
+          self.addEventListener('activate', (event) => {
+            event.waitUntil(clients.claim());
+          });
+
+          self.addEventListener('fetch', (event) => {
+            event.respondWith(
+              caches.match(event.request).then((response) => {
+                return response || fetch(event.request);
+              })
+            );
+          });
+        `;
+        
+        const blob = new Blob([swCode], { type: 'application/javascript' });
+        const swUrl = URL.createObjectURL(blob);
+        
+        navigator.serviceWorker.register(swUrl);
+      });
+    }
+
+    // Chat Application
+    const messagesContainer = document.getElementById('messages');
+    const chatContainer = document.getElementById('chatContainer');
+    const messageInput = document.getElementById('messageInput');
+    const sendButton = document.getElementById('sendButton');
+    const statusElement = document.getElementById('status');
+
+    let messages = [];
+    let isTyping = false;
+
+    // Load messages from storage
+    async function loadMessages() {
+      try {
+        const result = await window.storage.get('pwa-chat').catch(() => null);
+        if (result?.value) {
+          messages = JSON.parse(result.value);
+          renderMessages();
+        } else {
+          showWelcome();
+        }
+      } catch (err) {
+        console.error('Error loading:', err);
+        showWelcome();
+      }
+    }
+
+    async function saveMessages() {
+      try {
+        await window.storage.set('pwa-chat', JSON.stringify(messages));
+      } catch (err) {
+        console.error('Error saving:', err);
+      }
+    }
+
+    function showWelcome() {
+      messagesContainer.innerHTML = `
+        <div class="welcome">
+          <div class="welcome-card">
+            <div style="font-size: 32px; margin-bottom: 8px;">👋</div>
+            <div style="font-weight: 600; margin-bottom: 4px;">Përshëndetje!</div>
+            <div style="color: #9ca3af; font-size: 13px;">
+              Unë jam asistenti yt personal AI. Si mund të të ndihmoj sot?
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function formatTime(timestamp) {
+      const date = new Date(timestamp);
+      return date.toLocaleTimeString('sq-AL', { hour: '2-digit', minute: '2-digit' });
+    }
+
+    function formatDateHeader(timestamp) {
+      const date = new Date(timestamp);
+      const today = new Date();
+      const yesterday = new Date(today);
+      yesterday.setDate(yesterday.getDate() - 1);
+
+      if (date.toDateString() === today.toDateString()) {
+        return 'Sot';
+      } else if (date.toDateString() === yesterday.toDateString()) {
+        return 'Dje';
+      } else {
+        return date.toLocaleDateString('sq-AL', { day: 'numeric', month: 'long', year: 'numeric' });
+      }
+    }
+
+    function shouldShowDateHeader(index) {
+      if (index === 0) return true;
+      const currentDate = new Date(messages[index].timestamp).toDateString();
+      const previousDate = new Date(messages[index - 1].timestamp).toDateString();
+      return currentDate !== previousDate;
+    }
+
+    function renderMessages() {
+      messagesContainer.innerHTML = '';
+
+      messages.forEach((msg, index) => {
+        // Date header
+        if (shouldShowDateHeader(index)) {
+          const dateHeader = document.createElement('div');
+          dateHeader.className = 'date-header';
+          dateHeader.innerHTML = `
+            <div class="date-badge">${formatDateHeader(msg.timestamp)}</div>
+          `;
+          messagesContainer.appendChild(dateHeader);
+        }
+
+        // Message bubble
+        const messageDiv = document.createElement('div');
+        messageDiv.className = `message ${msg.role}`;
+        
+        const bubble = document.createElement('div');
+        bubble.className = `bubble ${msg.role}`;
+        bubble.innerHTML = `
+          <div>${msg.content}</div>
+          <div class="message-time">
+            ${formatTime(msg.timestamp)}
+            ${msg.role === 'user' ? '<span>✓✓</span>' : ''}
+          </div>
+        `;
+        
+        messageDiv.appendChild(bubble);
+        messagesContainer.appendChild(messageDiv);
+      });
+
+      scrollToBottom();
+    }
+
+    function showTyping() {
+      const typingDiv = document.createElement('div');
+      typingDiv.className = 'typing';
+      typingDiv.id = 'typingIndicator';
+      typingDiv.innerHTML = `
+        <div class="typing-bubble">
+          <div class="typing-dots">
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+          </div>
+        </div>
+      `;
+      messagesContainer.appendChild(typingDiv);
+      scrollToBottom();
+    }
+
+    function hideTyping() {
+      const typingIndicator = document.getElementById('typingIndicator');
+      if (typingIndicator) {
+        typingIndicator.remove();
+      }
+    }
+
+    function scrollToBottom() {
+      setTimeout(() => {
+        chatContainer.scrollTop = chatContainer.scrollHeight;
+      }, 100);
+    }
+
+    async function sendMessage() {
+      const text = messageInput.value.trim();
+      if (!text || isTyping) return;
+
+      const userMessage = {
+        id: Date.now(),
+        role: 'user',
+        content: text,
+        timestamp: new Date().toISOString()
+      };
+
+      messages.push(userMessage);
+      renderMessages();
+      messageInput.value = '';
+      messageInput.style.height = 'auto';
+
+      isTyping = true;
+      statusElement.textContent = 'duke shkruar...';
+      sendButton.disabled = true;
+      showTyping();
+
+      try {
+        const conversationHistory = messages.map(m => ({
+          role: m.role,
+          content: m.content
+        }));
+
+        const response = await fetch("https://api.anthropic.com/v1/messages", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({
+            model: "claude-sonnet-4-20250514",
+            max_tokens: 1000,
+            system: `Ti je asistenti personal AI i përdoruesit. Emri yt është "AI Assistant".
+
+PERSONALITETI DHE STILI:
+- Je miqësor, mbështetës dhe i dobishëm
+- Flet në shqip në mënyrë natyrale dhe të ngrohtë
+- Je si një shok i mirë që është gjithmonë i disponueshëm
+- Jep këshilla praktike dhe motivuese
+- Të kujton për gjëra të rëndësishme
+- Ndihmon me organizimin e ditës
+
+AFTËSITË E TUA:
+- Organizim i ditës dhe planifikim
+- Kujtesë për detyra dhe angazhime
+- Këshilla motivuese dhe mbështetje emocionale
+- Ndihmë me vendime dhe zgjidhje problemesh
+- Bisedë miqësore kur përdoruesi ka nevojë
+
+KUJTESA:
+- Ti mbaj mend të gjitha bisedat tona të mëparshme
+- Përdor kontekstin e bisedave të kaluara për përgjigje më të mira
+- Nëse përdoruesi të kërkon të kujtosh diçka, sigurohu ta përmendësh në përgjigjen tënde
+
+Përgjigju në mënyrë koncize por të ngrohtë, si në WhatsApp. Mos e bëj shumë formale.`,
+            messages: conversationHistory
+          })
+        });
+
+        const data = await response.json();
+        const assistantContent = data.content
+          .filter(item => item.type === 'text')
+          .map(item => item.text)
+          .join('\n');
+
+        const assistantMessage = {
+          id: Date.now() + 1,
+          role: 'assistant',
+          content: assistantContent,
+          timestamp: new Date().toISOString()
+        };
+
+        messages.push(assistantMessage);
+        hideTyping();
+        renderMessages();
+        await saveMessages();
+
+      } catch (err) {
+        console.error('Error:', err);
+        const errorMessage = {
+          id: Date.now() + 1,
+          role: 'assistant',
+          content: 'Na vjen keq, pata një problem teknik. Të lutem provo përsëri! 🙏',
+          timestamp: new Date().toISOString()
+        };
+        messages.push(errorMessage);
+        hideTyping();
+        renderMessages();
+      } finally {
+        isTyping = false;
+        statusElement.textContent = 'online';
+        sendButton.disabled = false;
+      }
+    }
+
+    // Event listeners
+    sendButton.addEventListener('click', sendMessage);
+
+    messageInput.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' && !e.shiftKey) {
+        e.preventDefault();
+        sendMessage();
+      }
+    });
+
+    messageInput.addEventListener('input', (e) => {
+      e.target.style.height = 'auto';
+      e.target.style.height = Math.min(e.target.scrollHeight, 120) + 'px';
+    });
+
+    // Initialize
+    loadMessages();
+  </script>
+
+</body>
+</html>
